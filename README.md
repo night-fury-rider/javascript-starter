@@ -1,4 +1,4 @@
-# React Starter
+# JavaScript Starter
 
 A minimal starter project built with HTML, CSS, and Vanilla JavaScript.
 
